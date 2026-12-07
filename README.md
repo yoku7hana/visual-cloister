@@ -29,8 +29,3 @@ Free to use, share, adapt, and use commercially. Please give credit to yoku7hana
 
 The author (yoku7hana) accepts no liability for any third-party use, adaptation, or derivative works of this content.<br>
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
-
-## 🌿 List 列表
-
-### 📂 illustrations 插图
-
